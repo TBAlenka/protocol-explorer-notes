@@ -1,6 +1,6 @@
 # Protocol Explorer — конспект по интернет-протоколам
 
-Краткие структурированные конспекты по сетевым протоколам: от канального уровня до прикладного, включая протоколы безопасности. Материал собран по мотивам сайта [protocol-explorer-alpha.vercel.app](https://protocol-explorer-alpha.vercel.app) 
+Краткий конспект по сетевым протоколам. Материал взят с сайта: [protocol-explorer-alpha.vercel.app](https://protocol-explorer-alpha.vercel.app) 
 
 
 ## Содержание репозитория
